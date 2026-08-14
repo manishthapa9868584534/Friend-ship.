@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Friendship Test ❤️</title>
+</head>
+<body>
+    <h1>Friendship Test ❤️</h1>
+
+    <input id="name" placeholder="Enter your name">
+    <br><br>
+
+    <input id="score" type="number" placeholder="Score 1-100">
+    <br><br>
+
+    <button onclick="testFriend()">Test</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function testFriend() {
+            let name = document.getElementById("name").value;
+            let score = Number(document.getElementById("score").value);
+
+            if (score >= 90) {
+                document.getElementById("result").innerHTML =
+                    name + " is your BEST FRIEND ❤️";
+            } else if (score >= 50) {
+                document.getElementById("result").innerHTML =
+                    name + " is a GOOD FRIEND 😊";
+            } else {
+                document.getElementById("result").innerHTML =
+                    name + " is a BAD FRIEND 😂";
+            }
+        }
+    </script>
+</body>
+</html>
